@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Típicos Pinoleros | Cocina Tradicional Nicaragüense en Managua</title>
+  <meta name="description" content="Restaurante Típicos Pinoleros en Managua, frente a la Estatua de Monseñor Lezcano. Desayunos típicos, carnes a las brasas, sopas de domingo, música en vivo y reservaciones.">
+  <meta property="og:title" content="Típicos Pinoleros | Managua">
+  <meta property="og:description" content="Gastronomía tradicional nicaragüense todos los días de 7:00 a.m. a 11:00 p.m. Reserve su mesa en línea.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Ir al contenido principal</a>
+
+  <!-- Franja informativa superior -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <div class="top-bar__item">
+        <span class="status-indicator" id="live-status-dot" aria-hidden="true"></span>
+        <span id="live-status-text">Abierto hoy · 7:00 a.m. – 11:00 p.m.</span>
+      </div>
+      <div class="top-bar__meta">
+        <span>Frente a la Estatua de Monseñor Lezcano, Managua</span>
+        <span class="top-bar__sep" aria-hidden="true">/</span>
+        <a href="tel:+50589737525">+505 8973-7525</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navegación principal -->
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="Típicos Pinoleros Inicio">
+        <span class="brand__title">Típicos Pinoleros</span>
+        <span class="brand__subtitle">Managua · Nicaragua</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#propuesta" class="nav__link">Propuesta</a>
+        <a href="#menu" class="nav__link">Menú</a>
+        <a href="#domingos" class="nav__link">Domingos y Música</a>
+        <a href="#ubicacion" class="nav__link">Ubicación</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="https://www.instagram.com/tipicospinoleros.nic/" target="_blank" rel="noopener noreferrer" class="header__social" aria-label="Instagram oficial de Típicos Pinoleros">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          <span>@tipicospinoleros.nic</span>
+        </a>
+        <a href="#reservaciones" class="btn btn--primary btn--sm">Reservar mesa</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú de navegación">
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú móvil -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <span class="brand__title">Típicos Pinoleros</span>
+        <button type="button" class="mobile-drawer__close" id="drawer-close" aria-label="Cerrar menú">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Navegación móvil">
+        <a href="#propuesta" class="mobile-drawer__link">Propuesta</a>
+        <a href="#menu" class="mobile-drawer__link">Menú</a>
+        <a href="#domingos" class="mobile-drawer__link">Domingos y Música</a>
+        <a href="#ubicacion" class="mobile-drawer__link">Ubicación</a>
+        <a href="#reservaciones" class="btn btn--primary btn--full">Reservar mesa</a>
+      </nav>
+      <div class="mobile-drawer__footer">
+        <p>Frente a la Estatua de Monseñor Lezcano, Managua</p>
+        <p><a href="tel:+50589737525">+505 8973-7525</a></p>
+        <p><a href="https://www.instagram.com/tipicospinoleros.nic/" target="_blank" rel="noopener noreferrer">@tipicospinoleros.nic</a></p>
+      </div>
+    </div>
+  </div>
+
+  <main id="contenido-principal">
+    <!-- Hero Editorial -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content" data-reveal>
+          <p class="eyebrow">Cocina Tradicional Nicaragüense · Managua</p>
+          <h1 class="hero__title">El sabor de nuestra tierra, servido con oficio y hospitalidad.</h1>
+          <p class="hero__lead">
+            Desde desayunos recién hechos y almuerzos ejecutivos hasta cortes a las brasas, sopas dominicales y veladas con música en vivo frente a la Estatua de Monseñor Lezcano.
+          </p>
+          <div class="hero__cta">
+            <a href="#reservaciones" class="btn btn--primary">Reservar una mesa</a>
+            <a href="#menu" class="btn btn--outline">Explorar el menú</a>
+          </div>
+          <dl class="hero__metrics">
+            <div class="metric">
+              <dt>Horario continuo</dt>
+              <dd>07:00 a.m. – 11:00 p.m.</dd>
+            </div>
+            <div class="metric">
+              <dt>Especialidad dominical</dt>
+              <dd>Sopas y nacatamales</dd>
+            </div>
+            <div class="metric">
+              <dt>Fines de semana</dt>
+              <dd>Música en vivo</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__media" data-reveal>
+          <figure class="editorial-frame">
+            <img src="assets/hero-plato.jpg" alt="Carne asada nicaragüense servida con gallo pinto, queso frito, tajadas maduras y ensalada fresca en Típicos Pinoleros" width="900" height="1050" loading="eager">
+            <figcaption class="editorial-frame__caption">
+              <span class="caption__tag">Especialidad de la casa</span>
+              <span class="caption__text">Carne asada adobada en naranja agria y achiote, acompañada de gallo pinto y queso frito.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Propuesta Gastronómica -->
+    <section class="section section--tinted" id="propuesta">
+      <div class="container split-editorial">
+        <div class="split-editorial__media" data-reveal>
+          <figure class="editorial-frame editorial-frame--secondary">
+            <img src="assets/salon-colonial.jpg" alt="Salón principal de Típicos Pinoleros con mesas de madera y ambientación cálida tradicional" width="840" height="720" loading="lazy">
+          </figure>
+        </div>
+        <div class="split-editorial__content" data-reveal>
+          <p class="eyebrow">Nuestra Mesa</p>
+          <h2 class="section__title">Recetas de raíz pinolera en un ambiente formal y familiar.</h2>
+          <p class="section__text">
+            En Típicos Pinoleros honramos la cocina nicaragüense de cada tiempo del día: el maíz molido, los frijoles rojos cocidos a fuego lento, los cortes seleccionados al carbón y las bebidas tradicionales batidas al momento.
+          </p>
+          <p class="section__text">
+            Nuestro salón está preparado tanto para un desayuno temprano o un almuerzo ejecutivo en Managua, como para celebraciones familiares y noches de música en vivo.
+          </p>
+          <ul class="pillar-list">
+            <li>
+              <span class="pillar-list__title">Ingredientes locales frescos</span>
+              <span class="pillar-list__desc">Tortillas palmeadas del día, quesos artesanales y adobos preparados en casa.</span>
+            </li>
+            <li>
+              <span class="pillar-list__title">Atención para grupos y eventos</span>
+              <span class="pillar-list__desc">Mesas amplias y coordinación previa para cumpleaños, reuniones corporativas y celebraciones.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menú Interactivo -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">Carta de la Casa</p>
+            <h2 class="section__title">Menú Tradicional</h2>
+          </div>
+          <p class="section-head__aside">
+            Explore nuestras categorías o pre-seleccione platillos para incluirlos directamente en su solicitud de reserva.
+          </p>
+        </div>
+
+        <!-- Controles del menú -->
+        <div class="menu-toolbar" data-reveal>
+          <div class="menu-tabs" role="tablist" aria-label="Categorías del menú" id="menu-tabs">
+            <!-- Generado dinámicamente por js/app.js -->
+          </div>
+          <div class="menu-search">
+            <label for="menu-search-input" class="sr-only">Buscar platillo</label>
+            <svg class="menu-search__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="menu-search-input" class="menu-search__input" placeholder="Buscar platillo o ingrediente..." autocomplete="off">
+          </div>
+        </div>
+
+        <!-- Barra de pre-selección para reserva -->
+        <div class="selection-bar" id="selection-bar" hidden>
+          <div class="selection-bar__info">
+            <strong id="selection-count">0 platillos</strong> pre-seleccionados para su mesa
+            <span class="selection-bar__preview" id="selection-preview"></span>
+          </div>
+          <div class="selection-bar__actions">
+            <button type="button" class="btn btn--ghost btn--sm" id="clear-selection-btn">Limpiar</button>
+            <a href="#reservaciones" class="btn btn--primary btn--sm" id="apply-selection-btn">Adjuntar a reserva</a>
+          </div>
+        </div>
+
+        <!-- Lista de platillos -->
+        <div class="menu-grid" id="menu-grid" aria-live="polite">
+          <!-- Generado dinámicamente por js/app.js -->
+        </div>
+
+        <div class="menu-empty" id="menu-empty" hidden>
+          <p>No encontramos platillos que coincidan con su búsqueda. Pruebe con otro término o restablezca la categoría.</p>
+          <button type="button" class="btn btn--outline btn--sm" id="reset-menu-btn">Ver toda la carta</button>
+        </div>
+
+        <p class="menu-footnote">
+          Precios expresados en córdobas nicaragüenses (C$). Disponibilidad de platillos especiales sujeta a horario y temporada. Para requerimientos dietéticos, indíquelo al reservar.
+        </p>
+      </div>
+    </section>
+
+    <!-- Domingos y Agenda de Música en Vivo -->
+    <section class="section section--tinted" id="domingos">
+      <div class="container">
+        <div class="feature-band" data-reveal>
+          <div class="feature-band__content">
+            <p class="eyebrow">Tradición de Fin de Semana</p>
+            <h2 class="section__title">Domingos de sopas, nacatamales y veladas con música en vivo.</h2>
+            <p class="section__text">
+              Cada fin de semana nuestro salón cobra vida con presentaciones artísticas de música romántica, boleros y repertorio bailable de antaño, junto a nuestras ollas dominicales preparadas desde temprano.
+            </p>
+            <div class="agenda-list" id="agenda-list">
+              <!-- Generado dinámicamente por js/app.js -->
+            </div>
+            <div class="feature-band__actions">
+              <a href="#reservaciones" class="btn btn--primary" data-prefill-occasion="Fin de semana / Música en vivo">Reservar para fin de semana</a>
+            </div>
+          </div>
+          <div class="feature-band__media">
+            <figure class="editorial-frame editorial-frame--secondary">
+              <img src="assets/tradicion-domingo.jpg" alt="Nacatamal tradicional en hoja de plátano acompañado de sopa dominical y cacao helado" width="840" height="920" loading="lazy">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservaciones (Núcleo de contacto y apartado) -->
+    <section class="section section--dark" id="reservaciones">
+      <div class="container reservation-layout">
+        <div class="reservation-info" data-reveal>
+          <p class="eyebrow eyebrow--light">Reservaciones y Atención Directa</p>
+          <h2 class="section__title section__title--light">Aparte su mesa en segundos.</h2>
+          <p class="reservation-info__lead">
+            Complete el formulario con la fecha, hora y número de acompañantes. Generaremos su código de solicitud al instante para confirmarlo directamente con nuestro equipo por WhatsApp o Instagram.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <span class="contact-card__label">Línea principal y WhatsApp</span>
+              <a href="tel:+50589737525" class="contact-card__value">+505 8973-7525</a>
+            </div>
+            <div class="contact-card">
+              <span class="contact-card__label">Líneas de eventos y grupos</span>
+              <span class="contact-card__value">+505 5866-4787 · +505 7616-4592</span>
+            </div>
+            <div class="contact-card">
+              <span class="contact-card__label">Instagram oficial</span>
+              <a href="https://www.instagram.com/tipicospinoleros.nic/" target="_blank" rel="noopener noreferrer" class="contact-card__value">@tipicospinoleros.nic</a>
+            </div>
+            <div class="contact-card">
+              <span class="contact-card__label">Dirección</span>
+              <span class="contact-card__value">Frente a la Estatua de Monseñor Lezcano, Managua</span>
+            </div>
+          </div>
+
+          <div class="recent-booking" id="recent-booking" hidden>
+            <p class="recent-booking__title">Última solicitud registrada en este dispositivo</p>
+            <p class="recent-booking__detail" id="recent-booking-detail"></p>
+          </div>
+        </div>
+
+        <div class="reservation-card" data-reveal>
+          <form id="reservation-form" class="res-form" novalidate>
+            <div class="res-form__header">
+              <h3>Solicitud de Reserva</h3>
+              <p>Todos los campos marcados con * son obligatorios.</p>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="res-name">Nombre completo *</label>
+                <input type="text" id="res-name" name="name" placeholder="Ej. Carlos Mendoza" required autocomplete="name">
+                <span class="field-error" id="err-name" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <label for="res-phone">Teléfono / WhatsApp *</label>
+                <input type="tel" id="res-phone" name="phone" placeholder="Ej. +505 8888-0000" required autocomplete="tel">
+                <span class="field-error" id="err-phone" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row form-row--three">
+              <div class="form-field">
+                <label for="res-date">Fecha *</label>
+                <input type="date" id="res-date" name="date" required>
+                <span class="field-error" id="err-date" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <label for="res-time">Hora *</label>
+                <select id="res-time" name="time" required>
+                  <option value="">Seleccionar hora</option>
+                </select>
+                <span class="field-error" id="err-time" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <label for="res-guests">Personas *</label>
+                <select id="res-guests" name="guests" required>
+                  <option value="2">2 personas</option>
+                  <option value="3">3 personas</option>
+                  <option value="4" selected>4 personas</option>
+                  <option value="5">5 personas</option>
+                  <option value="6">6 personas</option>
+                  <option value="8">8 personas</option>
+                  <option value="10">10 personas</option>
+                  <option value="12+">12+ personas (Grupo)</option>
+                </select>
+                <span class="field-error" id="err-guests" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="res-zone">Área preferida</label>
+                <select id="res-zone" name="zone">
+                  <option value="Salón principal">Salón principal</option>
+                  <option value="Cerca del escenario (Música en vivo)">Cerca del escenario (Música en vivo)</option>
+                  <option value="Mesa familiar amplia">Mesa familiar amplia</option>
+                  <option value="Zona tranquila / Ejecutiva">Zona tranquila / Ejecutiva</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="res-occasion">Motivo o servicio</label>
+                <select id="res-occasion" name="occasion">
+                  <option value="Almuerzo o cena">Almuerzo o cena</option>
+                  <option value="Desayuno tradicional">Desayuno tradicional</option>
+                  <option value="Almuerzo ejecutivo">Almuerzo ejecutivo</option>
+                  <option value="Fin de semana / Música en vivo">Fin de semana / Música en vivo</option>
+                  <option value="Celebración o cumpleaños">Celebración o cumpleaños</option>
+                  <option value="Reunión corporativa">Reunión corporativa</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="res-notes">Notas adicionales o platillos pre-seleccionados</label>
+              <textarea id="res-notes" name="notes" rows="3" placeholder="Indique si desea silla para niño, montaje especial o platillos de su preferencia..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Confirmar solicitud de mesa</button>
+            <p class="res-form__disclaimer">
+              Sin cargos por reservación. Su mesa queda sujeta a confirmación final vía WhatsApp o mensaje directo.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ubicación y Preguntas Frecuentes -->
+    <section class="section" id="ubicacion">
+      <div class="container location-grid">
+        <div class="location-card" data-reveal>
+          <p class="eyebrow">Cómo Llegar</p>
+          <h2 class="section__title">En el corazón de Monseñor Lezcano.</h2>
+          <p class="section__text">
+            Nos encontramos ubicados frente a la Estatua de Monseñor Lezcano, en Managua, Nicaragua. Un punto céntrico y de fácil acceso para desayunos, almuerzos ejecutivos y veladas familiares.
+          </p>
+
+          <dl class="location-details">
+            <div>
+              <dt>Dirección exacta</dt>
+              <dd>Frente a la Estatua de Monseñor Lezcano, Managua, Nicaragua.</dd>
+            </div>
+            <div>
+              <dt>Horario de atención</dt>
+              <dd>Lunes a domingo, de 7:00 a.m. a 11:00 p.m.</dd>
+            </div>
+            <div>
+              <dt>Contacto directo</dt>
+              <dd>+505 8973-7525 · <a href="https://www.instagram.com/tipicospinoleros.nic/" target="_blank" rel="noopener noreferrer">@tipicospinoleros.nic</a></dd>
+            </div>
+          </dl>
+
+          <div class="location-card__actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=Estatua+de+Monsenor+Lezcano+Managua+Nicaragua" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Abrir en Google Maps</a>
+            <a href="https://www.instagram.com/tipicospinoleros.nic/" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">Ver perfil en Instagram</a>
+          </div>
+        </div>
+
+        <div class="faq-block" data-reveal>
+          <p class="eyebrow">Información Útil</p>
+          <h2 class="section__title">Preguntas Frecuentes</h2>
+          <div class="faq-list" id="faq-list">
+            <!-- Generado dinámicamente por js/app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="brand__title brand__title--light">Típicos Pinoleros</span>
+        <p class="footer__desc">
+          Cocina tradicional nicaragüense frente a la Estatua de Monseñor Lezcano, Managua.
+        </p>
+      </div>
+      <div class="footer__col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#propuesta">Propuesta</a></li>
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="#domingos">Domingos y Música</a></li>
+          <li><a href="#reservaciones">Reservaciones</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Horarios</h4>
+        <ul>
+          <li>Lunes a domingo</li>
+          <li>7:00 a.m. – 11:00 p.m.</li>
+          <li>Sopas tradicionales: Domingos</li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:+50589737525">+505 8973-7525</a></li>
+          <li>+505 5866-4787</li>
+          <li><a href="https://www.instagram.com/tipicospinoleros.nic/" target="_blank" rel="noopener noreferrer">Instagram @tipicospinoleros.nic</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span id="current-year">2026</span> Típicos Pinoleros. Managua, Nicaragua.</p>
+      <p>Gastronomía típica pinolera.</p>
+    </div>
+  </footer>
+
+  <!-- Modal de confirmación de reserva -->
+  <div class="modal-backdrop" id="reservation-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-dialog__head">
+        <div>
+          <p class="eyebrow">Solicitud Registrada</p>
+          <h3 id="modal-title">Resumen de su Reservación</h3>
+        </div>
+        <button type="button" class="modal-dialog__close" id="modal-close" aria-label="Cerrar ventana">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-dialog__body" id="modal-summary">
+        <!-- Llenado por js/app.js -->
+      </div>
+      <div class="modal-dialog__actions">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full" id="modal-whatsapp-link">Enviar confirmación por WhatsApp</a>
+        <button type="button" class="btn btn--outline btn--full" id="modal-copy-btn">Copiar resumen para Instagram DM</button>
+      </div>
+      <p class="modal-dialog__feedback" id="modal-copy-feedback" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
